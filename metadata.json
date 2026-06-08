@@ -1,0 +1,8 @@
+{
+  "uuid": "gnome-color-picker@local",
+  "name": "GNOME Color Picker",
+  "author": "lefred with codex",
+  "description": "Pick a color anywhere on the screen, copy its HTML hex value, and keep the last 10 picked colors.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "url": "https://extensions.gnome.org/"
+}

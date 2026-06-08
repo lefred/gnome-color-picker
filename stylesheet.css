@@ -1,0 +1,11 @@
+.gnome-color-picker-swatch {
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  height: 16px;
+  margin-right: 8px;
+  width: 16px;
+}
+
+.gnome-color-picker-muted {
+  color: rgba(255, 255, 255, 0.55);
+}
